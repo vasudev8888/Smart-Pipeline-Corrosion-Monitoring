@@ -1,5 +1,5 @@
-
-streamlit
+streamlit>=1.50,<2
 pandas
 numpy
-plotly
+plotly>=5
+reportlab==4.2.5
